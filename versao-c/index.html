@@ -15,10 +15,10 @@
 <link rel="stylesheet" href="../assets/base.css">
 <style>
 .abre{position:relative;isolation:isolate}
-.lado{position:relative;background:var(--roxo);overflow:hidden;height:clamp(390px,70vw,560px);isolation:isolate;clip-path:polygon(0 0,100% 0,100% calc(100% - 56px),0 100%)}
-.lado .logo{position:absolute;left:0;top:0;width:150px;height:auto;padding:12px 44px 12px 16px;background:var(--preto);clip-path:polygon(0 0,100% 0,calc(100% - 36px) 100%,0 100%)}
-.lado .marca{position:absolute;z-index:-1;width:104%;left:-2%;top:88px;aspect-ratio:891/465}
-.lado h1{position:absolute;left:20px;bottom:74px;font-size:clamp(1.75rem,8.5vw,3.6rem);white-space:pre-line}
+.lado{background:var(--roxo);overflow:hidden;padding:24px 20px 92px;clip-path:polygon(0 0,100% 0,100% calc(100% - 56px),0 100%)}
+.lado .assina{letter-spacing:.42em;font-size:.95rem;font-weight:500}
+.lado .marca{position:relative;width:min(100%,560px);aspect-ratio:891/465;margin:26px 0 30px}
+.lado h1{font-size:clamp(1.75rem,8.5vw,3.6rem);white-space:pre-line}
 .painel{padding:30px 20px 60px}
 .painel>p{margin-bottom:22px;color:var(--cinza);max-width:42ch}
 .compara{background:#fff;color:var(--preto);padding-block:72px}
@@ -42,10 +42,9 @@ td i{display:block;width:14px;height:3px;background:#9a92a8;margin:auto}
 @media(min-width:960px){
  .dentro{padding-inline:40px}
  .abre{display:grid;grid-template-columns:1.5fr 1fr;min-height:max(100vh,720px)}
- .lado{height:auto;clip-path:polygon(0 0,100% 0,calc(100% - min(46.6vh,16vw)) 100%,0 100%)}
- .lado .logo{width:270px;padding:24px 86px 24px 40px;clip-path:polygon(0 0,100% 0,calc(100% - 66px) 100%,0 100%)}
- .lado .marca{width:88%;left:3%;top:50%;translate:0 -54%}
- .lado h1{left:40px;bottom:44px;font-size:clamp(2.2rem,3.8vw,4.6rem)}
+ .lado{display:grid;grid-template-rows:auto 1fr auto;padding:34px 40px 44px;clip-path:polygon(0 0,100% 0,calc(100% - min(46.6vh,16vw)) 100%,0 100%)}
+ .lado .marca{width:min(82%,118vh);margin:auto 0}
+ .lado h1{font-size:clamp(2.2rem,3.8vw,4.6rem)}
  .painel{padding:36px max(40px,calc((100vw - 1400px)/2)) 36px 0;align-self:center;position:relative;z-index:1}
  .compara{padding-block:110px}
  .compara .dentro{display:grid;grid-template-columns:1fr 1.35fr;gap:70px;align-items:start}
@@ -61,7 +60,7 @@ td i{display:block;width:14px;height:3px;background:#9a92a8;margin:auto}
 <body>
 <main>
 <section class="abre">
-<div class="lado"><div class="marca"><img class="s" src="../assets/s-tom.svg" alt=""><img class="t" src="../assets/t-tom.svg" alt=""></div><a href="https://www.instagram.com/trainedbysergio/" aria-label="Trained by Sergio no Instagram"><img class="logo" src="../assets/logo.svg" width="910" height="585" alt="Trained by Sergio"></a><h1>Monte seu
+<div class="lado"><div class="assina">TRAINED BY SERGIO</div><div class="marca" role="img" aria-label="Logo TS"><img class="s" src="../assets/s-preto.svg" alt=""><img class="t" src="../assets/t.svg" alt=""></div><h1>Monte seu
 treino comigo</h1></div>
 <div class="painel"><p>Consultoria online de musculação baseada em evidência. Escolha as opções, veja o valor e me mande pelo WhatsApp.</p><form class="monta"></form></div>
 </section>
