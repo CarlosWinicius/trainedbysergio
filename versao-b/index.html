@@ -16,13 +16,13 @@
 <link rel="stylesheet" href="../assets/base.css">
 <style>
 .palco{position:relative;height:min(66svh,600px);overflow:hidden;isolation:isolate}
-.palco .s{position:absolute;z-index:-2;width:150%;max-width:none;left:-34%;top:9%;height:auto}
-.palco .homem{position:absolute;z-index:-1;bottom:0;left:50%;translate:-50% 0;height:92%;width:auto;-webkit-mask:linear-gradient(#000 60%,transparent 97%);mask:linear-gradient(#000 60%,transparent 97%);animation:entra .7s cubic-bezier(.2,.8,.2,1) both}
+.palco .s{position:absolute;z-index:-2;width:min(92%,520px);left:0;right:0;margin-inline:auto;top:22px;height:auto}
+.palco .homem{position:absolute;z-index:-1;bottom:0;left:50%;translate:-50% 0;height:80%;width:auto;-webkit-mask:linear-gradient(#000 60%,transparent 97%);mask:linear-gradient(#000 60%,transparent 97%);animation:entra .7s cubic-bezier(.2,.8,.2,1) both}
 .palco .s{animation:entra-s .7s cubic-bezier(.2,.8,.2,1) both}
 @keyframes entra{from{transform:translateX(-70px);opacity:0}}
 @keyframes entra-s{from{transform:translateX(50vw)}}
-.lista{position:relative;padding:0 16px 56px;margin-top:-118px}
-.lista .logo{width:min(66vw,290px);height:auto;margin:0 auto}
+.lista{position:relative;padding:0 16px 56px;margin-top:-46px}
+.assina{text-align:center;letter-spacing:.42em;text-indent:.42em;font-size:1.02rem}
 .lista h1{font:500 1.13rem/1.45 Saira,sans-serif;text-transform:none;letter-spacing:0;text-align:center;margin:18px auto 24px;max-width:30ch}
 .barra{--corte:42px;display:flex;align-items:center;min-height:92px;padding:14px 50px 14px 58px;margin-top:10px;background:var(--grafite-2);text-decoration:none;color:var(--cinza);line-height:1.35;clip-path:polygon(var(--corte) 0,100% 0,calc(100% - var(--corte)) 100%,0 100%);transition:background .15s,color .15s}
 .barra b{display:block;color:#fff;font-size:1.32rem;line-height:1.1;margin-bottom:3px}
@@ -34,19 +34,19 @@
 @media(min-width:960px){
  .tudo{display:grid;grid-template-columns:1.08fr 1fr;min-height:100vh}
  .palco{position:sticky;top:0;height:100vh}
- .palco .s{width:116%;left:-22%;top:16%}
- .palco .homem{height:92%;-webkit-mask:none;mask:none}
- .lista{margin:0;padding:7vh 6vw 60px 2vw;max-width:680px}
- .lista .logo{margin:0 0 0 20px;width:300px}
+ .palco .s{width:92%;max-width:104vh;top:9vh}
+ .palco .homem{height:80%;-webkit-mask:none;mask:none}
+ .lista{margin:0;padding:10vh 6vw 60px 2vw;max-width:680px}
+ .assina{text-align:left;text-indent:0;margin-left:20px;font-size:1.3rem}
  .lista h1{text-align:left;margin:22px 0 26px 20px;font-size:1.25rem}
 }
 </style>
 </head>
 <body>
 <main class="tudo">
-<div class="palco"><img class="s" src="../assets/s.svg" width="584" height="343" alt=""><img class="homem" src="../assets/img/sergio-braco.webp" width="491" height="984" alt="Sérgio na academia, de regata preta" fetchpriority="high"></div>
+<div class="palco"><img class="s" src="../assets/ts.svg" width="891" height="465" alt="Logo TS"><img class="homem" src="../assets/img/sergio-braco.webp" width="491" height="984" alt="Sérgio na academia, de regata preta" fetchpriority="high"></div>
 <div class="lista">
-<img class="logo" src="../assets/logo.svg" width="910" height="585" alt="Trained by Sergio">
+<div class="assina">TRAINED BY SERGIO</div>
 <h1>Sérgio R. Gonçalves, profissional de Educação Física. Musculação baseada em evidência.</h1>
 <a class="barra um" data-msg="Oi, Sérgio! Vim pelo site e quero saber da consultoria online. Meu objetivo é: " href="https://wa.me/558191319764"><span><b class="forte">Consultoria online</b>Me conta seu objetivo pelo WhatsApp</span></a>
 <a class="barra " data-msg="Oi, Sérgio! Vim pelo site e quero os valores do plano Essencial." href="https://wa.me/558191319764"><span><b class="forte">Plano Essencial</b>Treino individualizado e suporte para dúvidas</span></a>
@@ -58,7 +58,7 @@
 <a class="barra " href="https://www.instagram.com/trainedbysergio/p/DYqOcp1lIMb/"><span><b class="forte">Volume demais</b>Quando o treino sabota a recuperação</span></a>
 </div>
 </main>
-<footer class="rodape"><div class="dentro"><img src="../assets/logo.svg" width="910" height="585" alt="Trained by Sergio"><span>Sérgio R. Gonçalves, profissional de Educação Física</span><a href="https://www.instagram.com/trainedbysergio/">@trainedbysergio</a><a href="https://www.instagram.com/winicius.dev/">Desenvolvido por Winicius.dev</a></div></footer>
+<footer class="rodape"><div class="dentro"><img src="../assets/logo.svg" width="910" height="585" alt="Trained by Sergio"><span>Sérgio R. Gonçalves, profissional de Educação Física</span><a href="https://www.instagram.com/trainedbysergio/">@trainedbysergio</a><a class="credito" href="https://www.instagram.com/winicius.dev/">Desenvolvido por <img src="../assets/winicius-dev.svg" width="44" height="44" alt=""><b>Winicius.dev</b></a></div></footer>
 <script src="../assets/site.js"></script>
 </body>
 </html>

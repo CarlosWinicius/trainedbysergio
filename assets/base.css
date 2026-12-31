@@ -35,5 +35,6 @@ h1,h2,h3,.forte{font-family:Archivo,sans-serif;font-style:italic;font-weight:900
 .rodape{border-top:1px solid var(--linha);color:var(--cinza);font-size:.96rem}
 .rodape .dentro{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 28px;padding-block:20px}
 .rodape img{width:104px;height:auto}
+.rodape .credito{gap:10px;text-decoration:none}.rodape .credito img{width:44px}.rodape .credito b{color:#fff;font-weight:600}
 .rodape a{display:inline-flex;align-items:center;min-height:44px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
