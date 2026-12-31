@@ -2,22 +2,29 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Prévias do site | Sérgio R. Gonçalves</title>
+<title>Prévias do site | Trained by Sergio</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="assets/favicon.svg">
 <style>
-@font-face{font-family:Archivo;src:url(assets/fontes/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
-*{box-sizing:border-box;margin:0}body{font:1.06rem/1.5 Archivo,sans-serif;background:#f7f4fb;color:#17121f;padding:36px 20px;max-width:760px;margin:auto}
-h1{font-size:clamp(2rem,8vw,3.2rem);line-height:1;letter-spacing:-.03em;margin-bottom:28px}
-a{display:block;text-decoration:none;color:#fff;padding:24px;margin-top:12px}a:focus-visible{outline:3px solid #17121f;outline-offset:3px}
-a b{display:block;font-size:1.5rem;font-weight:800}
-.a{background:#0b0810;border-radius:26px}.b{background:#fff;color:#17121f;border:1px solid #b9aecb}.c{background:#6a00f4}
+@font-face{font-family:Saira;src:url(assets/fontes/saira.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Archivo;src:url(assets/fontes/archivo-italico.woff2) format("woff2");font-style:italic;font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box;margin:0}body{font:1.06rem/1.5 Saira,sans-serif;background:#09070d;color:#fff;padding:34px 20px 60px}
+main{max-width:1180px;margin:auto}header img{width:150px;height:auto;display:block;margin-bottom:26px}
+h1{font:italic 900 clamp(1.8rem,7.6vw,3.2rem)/1 Archivo,sans-serif;font-stretch:118%;text-transform:uppercase;letter-spacing:-.025em;margin-bottom:28px}
+.lista{display:grid;gap:34px}a{color:inherit;text-decoration:none;display:block}a:focus-visible{outline:3px solid #a875ff;outline-offset:6px}
+a img{width:100%;height:auto;display:block;border:1px solid #3a3349}a:hover img{border-color:#a875ff}
+b{display:block;font-size:1.3rem;margin-top:12px}span{color:#bdb6c9}
+@media(min-width:860px){.lista{grid-template-columns:repeat(3,1fr);gap:24px}}
 </style>
 </head>
 <body>
-<h1>Sérgio, escolhe uma das três</h1>
-<a class="a" href="versao-a/"><b>Versão A</b>Página de links pra bio do Instagram. Sem preço, o valor é pedido no WhatsApp.</a>
-<a class="b" href="versao-b/"><b>Versão B</b>A pessoa monta o plano, vê o valor na hora e te manda pronto no WhatsApp.</a>
-<a class="c" href="versao-c/"><b>Versão C</b>Cartaz com os temas dos seus posts, as referências e a tabela de preços.</a>
+<main>
+<header><img src="assets/logo.svg" width="910" height="585" alt="Trained by Sergio"><h1>Escolhe uma das três</h1></header>
+<div class="lista">
+<a href="versao-a/"><img src="assets/img/previa-a.webp" width="720" height="450" alt=""><b>Versão A</b><span>Site completo: planos, valores e os temas dos posts.</span></a>
+<a href="versao-b/"><img src="assets/img/previa-b.webp" width="720" height="450" alt=""><b>Versão B</b><span>Página de links pra bio. Sem preço, o valor é pedido no WhatsApp.</span></a>
+<a href="versao-c/"><img src="assets/img/previa-c.webp" width="720" height="450" alt=""><b>Versão C</b><span>A pessoa já chega montando o plano e vendo o valor.</span></a>
+</div>
+</main>
 </body>
 </html>

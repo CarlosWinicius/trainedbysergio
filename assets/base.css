@@ -1,0 +1,39 @@
+@font-face{font-family:Archivo;src:url(fontes/archivo-italico.woff2) format("woff2");font-style:italic;font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Saira;src:url(fontes/saira.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* O corte inclinado segue a haste do T da logo: 88 de avanço para 187 de altura. */
+:root{--preto:#09070d;--grafite:#16131d;--grafite-2:#231e2e;--linha:#3a3349;--branco:#fff;--cinza:#bdb6c9;--roxo:#6900ff;--roxo-claro:#a875ff;--corte:27px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;background:var(--preto)}
+body{background:var(--preto);color:var(--branco);font:400 1.06rem/1.55 Saira,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}
+img{display:block}
+:focus-visible{outline:3px solid var(--roxo-claro);outline-offset:4px}
+h1,h2,h3,.forte{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:.98;letter-spacing:-.025em;text-wrap:balance}
+.dentro{max-width:1240px;margin-inline:auto;padding-inline:20px}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:10px 46px;background:var(--roxo);color:#fff;font-weight:650;font-size:1.12rem;line-height:1.2;text-align:center;text-decoration:none;clip-path:polygon(var(--corte) 0,100% 0,calc(100% - var(--corte)) 100%,0 100%);transition:background .15s,color .15s}
+.botao:hover{background:#fff;color:var(--preto)}
+.botao.claro{background:#fff;color:var(--preto)}
+.botao.claro:hover{background:var(--preto);color:#fff}
+.botao:focus-visible,.monta input:focus-visible+span{outline:0;box-shadow:inset 0 0 0 4px var(--roxo-claro)}
+.botao svg{width:24px;flex:none}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+.monta fieldset{border:0;padding:0;margin-bottom:18px;display:grid;grid-template-columns:1fr 1fr}
+.monta legend{padding:0 0 6px;font-weight:500;color:var(--cinza)}
+.monta label{position:relative;cursor:pointer}
+.monta label+label{margin-left:-20px}
+.monta input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.monta label span{display:flex;align-items:center;justify-content:center;min-height:54px;background:var(--grafite-2);color:var(--cinza);font-weight:600;font-size:1.08rem;clip-path:polygon(25px 0,100% 0,calc(100% - 25px) 100%,0 100%);transition:background .15s,color .15s}
+.monta label:hover span{color:#fff}
+.monta input:checked+span{background:#fff;color:var(--preto)}
+.valor{font-size:clamp(3.9rem,17.5vw,6.6rem);line-height:.9;display:block;font-variant-numeric:tabular-nums}
+.valor small{font-size:.36em;vertical-align:1.05em;margin-right:.12em}
+.resumo{display:block;margin-top:10px;font-weight:500}
+.sobra{display:block;min-height:1.6em;color:var(--roxo-claro);font-weight:500}
+.monta .botao{width:100%;padding-inline:32px;margin-top:10px}
+
+.rodape{border-top:1px solid var(--linha);color:var(--cinza);font-size:.96rem}
+.rodape .dentro{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 28px;padding-block:20px}
+.rodape img{width:104px;height:auto}
+.rodape a{display:inline-flex;align-items:center;min-height:44px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}

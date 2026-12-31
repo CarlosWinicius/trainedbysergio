@@ -3,152 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Musculação baseada em evidência | Sérgio R. Gonçalves</title>
-<meta name="description" content="Consultoria online de musculação baseada em evidência, com Sérgio R. Gonçalves, profissional de Educação Física. Veja os planos e fale pelo WhatsApp.">
+<title>Trained by Sergio | Monte seu plano</title>
+<meta name="description" content="Monte seu plano de consultoria online com Sérgio R. Gonçalves, veja o valor na hora e envie pelo WhatsApp.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#6a00f4">
-<meta property="og:title" content="Musculação baseada em evidência | Sérgio R. Gonçalves">
-<meta property="og:description" content="Hipertrofia não depende de sentir o músculo queimar.">
+<meta name="theme-color" content="#09070d">
+<meta property="og:title" content="Trained by Sergio | Monte seu plano">
+<meta property="og:description" content="Monte seu plano de consultoria online com Sérgio R. Gonçalves, veja o valor na hora e envie pelo WhatsApp.">
 <meta property="og:image" content="https://www.wita.com.br/trainedbysergio/assets/img/compartilhar.jpg">
 <link rel="icon" href="../assets/favicon.svg">
-<link rel="preload" href="../assets/fontes/big-shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fontes/archivo-italico.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/img/sergio-braco.webp" as="image">
+<link rel="stylesheet" href="../assets/base.css">
 <style>
-@font-face{font-family:Big;src:url(../assets/fontes/big-shoulders.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:Instrument;src:url(../assets/fontes/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--roxo:#6a00f4;--preto:#0c0713;--branco:#fff;--lilas:#d9c2ff}
-*{box-sizing:border-box;margin:0}
-body{background:var(--preto);color:var(--branco);font:400 1.06rem/1.55 Instrument,sans-serif;padding-bottom:72px}
-a{color:inherit;text-underline-offset:4px}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-h1,h2,h3,.dado{font-family:Big,sans-serif;font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:-.012em}
-.dentro{max-width:1240px;margin:auto;padding-inline:20px}
-.cartaz{background:var(--roxo);position:relative;overflow:hidden;isolation:isolate}
-.cartaz img{display:block;width:100%;height:36svh;object-fit:cover;object-position:40% 14%;mix-blend-mode:luminosity}
-.cartaz .botao{display:none}
-.cartaz .dentro{position:relative;z-index:1;padding-block:6px 30px}
-.marca{display:flex;justify-content:space-between;align-items:center;font-weight:600}
-.marca a{min-height:44px;display:flex;align-items:center}
-h1{font-size:clamp(3rem,16.8vw,8rem);line-height:.96;margin-top:12px}
-h1 span{display:block}
-.cartaz p{margin:16px 0 0;max-width:38ch;font-size:1.13rem;font-weight:500}
-.botao{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:12px 26px;background:var(--preto);color:#fff;font-weight:650;font-size:1.08rem;text-decoration:none}
-.botao:hover{background:#fff;color:var(--preto)}
-.tensao{padding-block:72px}
-.tensao h2{font-size:clamp(3.4rem,17vw,10rem);color:#a45cff}
-.tensao .col{margin-top:30px;display:grid;gap:34px}
-.tensao .col>p{font-size:1.25rem;max-width:36ch}
-.ref{list-style:none;padding:0}
-.ref li{border-top:1px solid #4a3a60;padding:13px 0;font-size:1rem;color:#cfc5dc}
-.ref a{color:#fff;font-weight:600}
-.volume{background:#fff;color:var(--preto);padding-block:72px}
-.volume h2{font-size:clamp(3rem,13.500vw,7.5rem);max-width:11ch}
-.volume p{max-width:44ch;margin-top:24px;font-size:1.15rem}
-.fatores{list-style:none;padding:0;margin-top:36px;color:var(--roxo)}
-.fatores li{font:900 clamp(2.5rem,12vw,4.9rem)/1 Big,sans-serif;text-transform:uppercase}
-.planos{display:grid}
-.planos>section{padding:64px 20px}
-.essencial{background:var(--lilas);color:var(--preto)}
-.premium{background:var(--roxo)}
-.planos h2{font-size:clamp(4.2rem,20vw,8.500rem)}
-.planos p{max-width:38ch;margin:16px 0 24px;font-size:1.1rem}
-.planos ul{padding:0;list-style:none;margin-bottom:28px}
-.planos li{padding:8px 0;border-top:1px solid #0c071340}
-.premium li{border-color:#ffffff55}
-.planos table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-bottom:26px}
-.planos caption{text-align:left;font-weight:650;padding-bottom:8px}
-.planos th,.planos td{border-top:2px solid currentColor;padding:10px 6px 10px 0;text-align:left;font-weight:500;vertical-align:baseline}
-.planos thead th{border:0;font-size:.95rem}
-.planos td{font:800 1.6rem/1 Big,sans-serif;white-space:nowrap}
-.planos .botao{width:100%}
-.premium .botao{background:#fff;color:var(--preto)}
-.premium .botao:hover{background:var(--preto);color:#fff}
-.fim{position:relative;overflow:hidden}
-.fim .dentro{padding-block:72px;display:grid;gap:34px}
-.fim h2{font-size:clamp(3rem,14vw,7.4rem)}
-.fim p{font-size:1.2rem;max-width:36ch;margin:22px 0 26px}
-.fim .botao{background:var(--roxo)}
-.fim .botao:hover{background:#fff}
-.fim img{width:100%;height:auto;display:block}
-footer{border-top:1px solid #35284a;color:#cfc5dc}
-footer .dentro{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;padding-block:14px}
-footer span,footer a{display:inline-flex;align-items:center;min-height:44px}
-.fixo{position:fixed;inset:auto 0 0;z-index:3}
-.fixo a{width:100%;min-height:64px;background:#fff;color:var(--preto);padding-bottom:calc(12px + env(safe-area-inset-bottom))}
-@media(min-width:860px){
- body{padding-bottom:0}.fixo{display:none}
+.abre{position:relative;isolation:isolate}
+.lado{position:relative;background:var(--roxo);overflow:hidden;height:min(60svh,520px);isolation:isolate;clip-path:polygon(0 0,100% 0,100% calc(100% - 56px),0 100%)}
+.lado .logo{position:absolute;left:0;top:0;width:186px;height:auto;padding:16px 56px 16px 20px;background:var(--preto);clip-path:polygon(0 0,100% 0,calc(100% - 46px) 100%,0 100%)}
+.lado .t{position:absolute;z-index:-2;width:190%;max-width:none;left:-8%;top:20%;height:auto;opacity:.16}
+.lado .homem{position:absolute;z-index:-1;right:-14%;bottom:0;height:96%;width:auto}
+.lado h1{position:absolute;left:20px;bottom:74px;font-size:clamp(2.35rem,11vw,3.4rem);max-width:5.4em}
+.painel{padding:30px 20px 60px}
+.painel>p{margin-bottom:22px;color:var(--cinza);max-width:42ch}
+.compara{background:#fff;color:var(--preto);padding-block:72px}
+.compara h2,.comeca h2{font-size:clamp(2.2rem,9.6vw,4.4rem);margin-bottom:26px}
+table{width:100%;border-collapse:collapse}
+th,td{border-top:1px solid #cfc9d9;padding:13px 6px;text-align:center}
+tbody th{text-align:left;font-weight:450;padding-left:0;line-height:1.3}
+thead th{border:0;font-weight:700}
+td,thead th+th{width:27%}
+td:last-child,thead th:last-child{background:var(--roxo);color:#fff;border-color:#ffffff40}
+td svg{width:24px;display:block;margin:auto}
+td i{display:block;width:14px;height:3px;background:#9a92a8;margin:auto}
+.comeca{position:relative;padding-top:76px;overflow:hidden}
+.comeca ol{list-style:none;padding:0;counter-reset:p}
+.comeca li{counter-increment:p;display:grid;grid-template-columns:70px 1fr;align-items:center;padding:16px 0;border-top:1px solid var(--linha);font-size:1.13rem}
+.comeca li::before{content:counter(p);font:italic 900 2.6rem/1 Archivo,sans-serif;font-stretch:118%;color:var(--roxo-claro)}
+.comeca .botao{margin:26px 0 0;width:100%}
+.comeca img{width:112%;max-width:none;margin:30px 0 0 -6%;height:auto;filter:brightness(1.2)}
+@media(min-width:960px){
  .dentro{padding-inline:40px}
- .cartaz img{position:absolute;right:0;top:0;width:44%;height:100%;object-position:30% 20%}
- .cartaz .botao{display:inline-flex}
- .cartaz .dentro{min-height:min(100vh,900px);display:flex;flex-direction:column;justify-content:space-between;padding-block:18px 44px}
- .marca{justify-content:flex-start;gap:28px}
- .cartaz p{margin-bottom:22px}
- h1{margin-top:20px;font-size:clamp(4rem,min(8.5vw,13.2vh),8.1rem)}
- .tensao,.volume{padding-block:110px}
- .tensao .col{grid-template-columns:1fr 1.3fr;gap:70px}
- .volume .dentro{display:grid;grid-template-columns:1.5fr 1fr;align-items:end;gap:50px}
- .planos{grid-template-columns:1fr 1.18fr}
- .planos>section{padding:80px 40px;display:flex;flex-direction:column}
- .essencial{padding-left:max(40px,calc((100vw - 1160px)/2))!important}
- .premium{padding-right:max(40px,calc((100vw - 1160px)/2))!important}
- .planos table{margin-top:auto}
- .fim .dentro{grid-template-columns:1.2fr 1fr;align-items:center}
+ .abre{display:grid;grid-template-columns:1.5fr 1fr;min-height:max(100vh,720px)}
+ .lado{height:auto;clip-path:polygon(0 0,100% 0,calc(100% - min(46.6vh,16vw)) 100%,0 100%)}
+ .lado .logo{width:270px;padding:24px 86px 24px 40px;clip-path:polygon(0 0,100% 0,calc(100% - 66px) 100%,0 100%)}
+ .lado .t{width:125%;left:-4%;top:26%}
+ .lado .homem{right:auto;left:28%;height:88%}
+ .lado h1{left:40px;bottom:48px;font-size:clamp(3rem,5vw,5.2rem)}
+ .painel{padding:36px max(40px,calc((100vw - 1400px)/2)) 36px 0;align-self:center;position:relative;z-index:1}
+ .compara{padding-block:110px}
+ .compara .dentro{display:grid;grid-template-columns:1fr 1.35fr;gap:70px;align-items:start}
+ td,thead th+th{width:21%}
+ .comeca{padding-top:100px}
+ .comeca .dentro{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:end}
+ .comeca .dentro>div{padding-bottom:90px}
+ .comeca img{margin:0;width:108%}
+ .comeca .botao{width:auto}
 }
 </style>
 </head>
 <body>
-<section class="cartaz">
-<img src="../assets/img/sergio-pb.webp" width="760" height="1000" alt="Sérgio na academia, mostrando o ombro e o braço" fetchpriority="high">
-<div class="dentro">
-<div class="marca"><span>Sérgio R. Gonçalves</span><a href="https://www.instagram.com/trainedbysergio/">@trainedbysergio</a></div>
-<div>
-<h1><span>Hipertrofia </span><span>não depende </span><span>de sentir </span><span>o músculo </span><span>queimar</span></h1>
-<p>Faço consultoria online de musculação baseada em evidência. Seu treino sai do seu objetivo e da sua rotina.</p>
-<a class="botao" data-msg="Oi, Sérgio! Vim pelo site e quero saber da consultoria online. Meu objetivo é: " href="https://wa.me/558191319764">Falar comigo no WhatsApp</a>
-</div>
-</div>
+<main>
+<section class="abre">
+<div class="lado"><img class="t" src="../assets/t.svg" width="891" height="465" alt=""><img class="homem" src="../assets/img/sergio-braco.webp" width="491" height="984" alt="Sérgio na academia, de regata preta" fetchpriority="high"><a href="https://www.instagram.com/trainedbysergio/" aria-label="Trained by Sergio no Instagram"><img class="logo" src="../assets/logo.svg" width="910" height="585" alt="Trained by Sergio"></a><h1>Monte seu treino comigo</h1></div>
+<div class="painel"><p>Consultoria online de musculação baseada em evidência. Escolha as opções, veja o valor e me mande pelo WhatsApp.</p><form class="monta"></form></div>
 </section>
-
-<section class="tensao"><div class="dentro">
-<h2>Depende de tensão mecânica</h2>
-<div class="col">
-<p>Sou profissional de Educação Física e coloco as referências nos posts pra você conferir. Estas são do post sobre hipertrofia.</p>
-<ul class="ref">
-<li><a href="https://doi.org/10.1519/JSC.0000000000000958">Schoenfeld e colaboradores, 2015</a><br>Cargas baixas e altas em homens treinados: força e hipertrofia</li>
-<li><a href="https://doi.org/10.1152/physrev.00039.2022">Roberts e colaboradores, 2023</a><br>Mecanismos da hipertrofia induzida por sobrecarga mecânica</li>
-<li><a href="https://doi.org/10.1007/s40279-022-01804-x">Alizadeh e colaboradores, 2023</a><br>Treino resistido e amplitude de movimento: revisão e meta-análise</li>
-<li><a href="https://www.instagram.com/trainedbysergio/p/DYVhmVkj7Hp/">Ver o post no Instagram</a></li>
-</ul>
-</div>
-</div></section>
-
-<section class="volume"><div class="dentro">
-<div><h2>Seu volume de treino pode estar sabotando sua recuperação</h2>
-<p>O quanto você consegue recuperar varia ao longo do tempo. Por isso o treino da consultoria é ajustado conforme a sua evolução, em vez de ficar parado na primeira ficha.</p></div>
-<ul class="fatores" aria-label="O que influencia a recuperação"><li>Sono</li><li>Alimentação</li><li>Estresse</li><li>Rotina</li></ul>
-</div></section>
-
-<div class="planos" id="planos">
-<section class="essencial"><h2>Essencial</h2>
-<p>Pra quem já tem experiência com musculação e busca treino individualizado e direcionamento profissional.</p>
-<ul><li>Anamnese e avaliação inicial</li><li>Treino 100% individualizado, de acordo com seu objetivo e rotina</li><li>Ajustes conforme sua evolução</li><li>Orientações para execução dos exercícios</li><li>Suporte para dúvidas</li></ul>
-<table><thead><tr><th><span>Valores</span></th><th scope="col">3 meses</th><th scope="col">6 meses</th></tr></thead><tbody>
-<tr><th scope="row">Individual</th><td>R$ 400</td><td>R$ 720</td></tr><tr><th scope="row">Individual com nutricionista</th><td>R$ 850</td><td>R$ 1.500</td></tr><tr><th scope="row">Dupla</th><td>R$ 750</td><td>R$ 1.300</td></tr><tr><th scope="row">Dupla com nutricionista</th><td>R$ 1.600</td><td>R$ 2.850</td></tr></tbody></table>
-<a class="botao" data-msg="Oi, Sérgio! Vim pelo site e tenho interesse no plano Essencial. Meu objetivo é: " href="https://wa.me/558191319764">Quero o Essencial</a></section>
-<section class="premium"><h2>Premium</h2>
-<p>Pra quem deseja acompanhamento mais próximo durante todo o processo.</p>
-<ul><li>Tudo o que está no Essencial</li><li>Análise de vídeos dos exercícios</li><li>Maior frequência de ajustes</li><li>Estratégias individualizadas</li><li>Maior suporte durante o processo</li></ul>
-<table><thead><tr><th><span>Valores</span></th><th scope="col">3 meses</th><th scope="col">6 meses</th></tr></thead><tbody>
-<tr><th scope="row">Individual</th><td>R$ 550</td><td>R$ 1.000</td></tr><tr><th scope="row">Individual com nutricionista</th><td>R$ 1.000</td><td>R$ 1.800</td></tr><tr><th scope="row">Dupla</th><td>R$ 1.050</td><td>R$ 1.900</td></tr><tr><th scope="row">Dupla com nutricionista</th><td>R$ 1.900</td><td>R$ 3.400</td></tr></tbody></table>
-<a class="botao" data-msg="Oi, Sérgio! Vim pelo site e tenho interesse no plano Premium. Meu objetivo é: " href="https://wa.me/558191319764">Quero o Premium</a></section>
-</div>
-
-<section class="fim"><div class="dentro">
-<div><h2>Me conta seu objetivo e sua rotina de treino</h2><p>Assim consigo te explicar qual das opções faz mais sentido pra você. Pagamento por Pix ou cartão.</p>
-<a class="botao" data-msg="Oi, Sérgio! Vim pelo site. Meu objetivo é: " href="https://wa.me/558191319764">Falar comigo no WhatsApp</a></div>
-<img src="../assets/img/sergio-puxada.webp" width="930" height="1080" loading="lazy" alt="Sérgio fazendo puxada na polia alta">
-</div></section>
-<footer><div class="dentro"><span>Sérgio R. Gonçalves, profissional de Educação Física</span><a href="https://www.instagram.com/winicius.dev/">Desenvolvido por Winicius.dev</a></div></footer>
-<div class="fixo"><a class="botao" data-msg="Oi, Sérgio! Vim pelo site e quero saber da consultoria online. Meu objetivo é: " href="https://wa.me/558191319764">Falar comigo no WhatsApp</a></div>
-<script src="../assets/whatsapp.js"></script>
+<section class="compara"><div class="dentro"><h2>O que muda pro Premium</h2><table><thead><tr><th><span class="oculto">Item</span></th><th scope="col">Essencial</th><th scope="col">Premium</th></tr></thead><tbody>
+<tr><th scope="row">Anamnese e avaliação inicial</th><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Treino 100% individualizado</th><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Planejamento de acordo com seu objetivo e rotina</th><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Ajustes conforme sua evolução</th><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Orientações para execução dos exercícios</th><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Suporte para dúvidas</th><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Acompanhamento mais próximo</th><td><i></i><span class="oculto">Não</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Maior frequência de ajustes</th><td><i></i><span class="oculto">Não</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Análise de vídeos dos exercícios</th><td><i></i><span class="oculto">Não</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Estratégias individualizadas</th><td><i></i><span class="oculto">Não</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+<tr><th scope="row">Maior suporte durante o processo</th><td><i></i><span class="oculto">Não</span></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="m4 13 5 5L20 6"/></svg><span class="oculto">Sim</span></td></tr>
+</tbody></table></div></section>
+<section class="comeca"><div class="dentro"><div><h2>Como começa</h2><ol><li>Você me conta seu objetivo e sua rotina de treino.</li><li>Eu te explico qual das opções faz mais sentido pra você.</li><li>Fazemos a anamnese e a avaliação inicial.</li><li>Você recebe o treino e a gente ajusta conforme a sua evolução.</li></ol><a class="botao" data-msg="Oi, Sérgio! Vim pelo site e quero saber da consultoria online. Meu objetivo é: " href="https://wa.me/558191319764"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.1.82.83-3-.2-.32A8.2 8.2 0 1 1 12 20.2Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.13-.17.24-.63.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5l.37-.43c.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.43.06-.66.31-.22.24-.86.84-.86 2.06 0 1.21.88 2.38 1 2.55.13.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg>Falar com o Sérgio</a></div><img src="../assets/img/sergio-puxada.webp" width="935" height="923" loading="lazy" alt="Sérgio fazendo puxada na polia alta"></div></section>
+</main>
+<footer class="rodape"><div class="dentro"><img src="../assets/logo.svg" width="910" height="585" alt="Trained by Sergio"><span>Sérgio R. Gonçalves, profissional de Educação Física</span><a href="https://www.instagram.com/trainedbysergio/">@trainedbysergio</a><a href="https://www.instagram.com/winicius.dev/">Desenvolvido por Winicius.dev</a></div></footer>
+<script src="../assets/site.js"></script>
 </body>
 </html>
