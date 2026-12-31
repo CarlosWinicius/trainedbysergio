@@ -18,12 +18,7 @@
 .abre{position:relative;height:100svh;min-height:620px;max-height:1080px;overflow:hidden;isolation:isolate}
 .marca,.homem{position:absolute;left:50%}
 .marca{top:92px;width:min(94vw,560px);aspect-ratio:891/465;translate:-50% 0;z-index:-2}
-.marca img{position:absolute;inset:0;width:100%;height:100%}
-.marca .t{animation:da-esquerda .7s cubic-bezier(.2,.8,.2,1) both}
-.marca .s{animation:da-direita .7s .08s cubic-bezier(.2,.8,.2,1) both}
-.homem{bottom:150px;translate:-50% 0;height:min(56svh,125vw);width:auto;z-index:-1;-webkit-mask:linear-gradient(#000 70%,transparent 98%);mask:linear-gradient(#000 70%,transparent 98%);filter:brightness(1.22) contrast(1.05);animation:sobe .8s .15s cubic-bezier(.2,.8,.2,1) both}
-@keyframes da-esquerda{from{transform:translateX(-60vw)}}
-@keyframes da-direita{from{transform:translateX(60vw)}}
+.homem{bottom:150px;translate:-50% 0;height:min(56svh,125vw);width:auto;z-index:-1;-webkit-mask:linear-gradient(#000 70%,transparent 98%);mask:linear-gradient(#000 70%,transparent 98%);filter:brightness(1.22) contrast(1.05);animation:sobe .8s .6s cubic-bezier(.2,.8,.2,1) both}
 @keyframes sobe{from{transform:translateY(90px);opacity:0}}
 .abre .assina{position:absolute;top:22px;left:0;right:0;text-align:center;letter-spacing:.42em;text-indent:.42em;font-size:.92rem}
 .abre .texto{position:absolute;inset:auto 0 0;padding-bottom:26px}
@@ -41,6 +36,8 @@
 .calcula{padding-block:84px}
 .calcula h2{font-size:clamp(2.3rem,10vw,4.4rem);margin-bottom:14px}
 .calcula .dentro>div>p{color:var(--cinza);max-width:38ch;margin-bottom:30px}
+.foto{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;clip-path:polygon(18% 0,100% 0,82% 100%,0 100%)}
+.calcula .foto{margin-bottom:34px}
 .ideias{border-top:1px solid var(--linha)}
 .ideias a{display:block;text-decoration:none;border-bottom:1px solid var(--linha);transition:background .15s}
 .ideias a .dentro{padding-block:30px}
@@ -51,7 +48,7 @@
 .fim .dentro{padding-top:64px}
 .fim h2{font-size:clamp(2.3rem,10.4vw,5rem)}
 .fim p{margin:16px 0 24px;font-size:1.15rem;max-width:36ch}
-.fim .homem2{height:auto;width:min(86%,440px);margin:34px auto 0}
+.fim .foto{aspect-ratio:88/100;margin:34px 0 56px}
 @media(min-width:900px){
  .dentro{padding-inline:40px}
  .marca{top:70px;width:min(78vw,124vh,1240px)}
@@ -68,10 +65,11 @@
  .premium{padding-right:max(40px,calc((100vw - 1160px)/2));padding-left:250px;margin-left:-130px;clip-path:polygon(var(--d,270px) 0,100% 0,100% 100%,0 100%)}
  .calcula{padding-block:120px}
  .calcula .dentro{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
- .calcula .dentro>div{position:sticky;top:60px}
+ .calcula .dentro>div{position:sticky;top:40px}
  .fim .dentro{display:grid;grid-template-columns:1.25fr 1fr;align-items:end;gap:50px;padding-top:80px}
  .fim .dentro>div{padding-bottom:90px}
- .fim .homem2{margin:0;width:100%;max-width:440px}
+ .fim .foto{margin:0 0 -1px;aspect-ratio:88/104}
+ .calcula .foto{margin:0;aspect-ratio:1/1.02}
 }
 </style>
 </head>
@@ -87,13 +85,13 @@
 <section class="plano essencial"><h2>Essencial</h2><p>Pra quem já tem experiência com musculação e busca direcionamento profissional.</p><ul><li>Anamnese e avaliação inicial</li><li>Treino 100% individualizado</li><li>Ajustes conforme sua evolução</li><li>Orientações para execução dos exercícios</li><li>Suporte para dúvidas</li></ul></section>
 <section class="plano premium"><h2>Premium</h2><p>Pra quem quer acompanhamento mais próximo durante todo o processo.</p><ul><li>Tudo o que está no Essencial</li><li>Análise de vídeos dos exercícios</li><li>Maior frequência de ajustes</li><li>Estratégias individualizadas</li><li>Maior suporte durante o processo</li></ul></section>
 </div>
-<section class="calcula"><div class="dentro"><div><h2>Monte o seu e veja o valor</h2><p>Dá pra treinar em dupla e incluir um nutricionista parceiro. Pagamento por Pix ou cartão.</p></div><form class="monta"></form></div></section>
+<section class="calcula"><div class="dentro"><div><h2>Monte o seu e veja o valor</h2><p>Dá pra treinar em dupla e incluir um nutricionista parceiro. Pagamento por Pix ou cartão.</p><img class="foto" src="../assets/img/foto-remada.webp" width="860" height="1100" loading="lazy" alt="Sérgio na remada alta, puxando a barra com um braço"></div><form class="monta"></form></div></section>
 <section class="ideias" aria-label="Posts do Instagram">
 <a href="https://www.instagram.com/trainedbysergio/p/DYVhmVkj7Hp/"><div class="dentro"><span class="forte">Hipertrofia não depende de sentir o músculo queimar</span><small>Ler o post e as referências</small></div></a>
 <a href="https://www.instagram.com/trainedbysergio/p/DYqOcp1lIMb/"><div class="dentro"><span class="forte">Seu volume de treino pode estar sabotando sua recuperação</span><small>Ler o post</small></div></a>
 <a href="https://www.instagram.com/trainedbysergio/p/DdaIiHoFMpo/"><div class="dentro"><span class="forte">Warm up e feeder set são coisas diferentes</span><small>Ler o post</small></div></a>
 </section>
-<section class="fim"><div class="dentro"><div><h2>Me conta seu objetivo e sua rotina</h2><p>Assim consigo te explicar qual das opções faz mais sentido pra você.</p><a class="botao claro" data-msg="Oi, Sérgio! Vim pelo site e quero saber da consultoria online. Meu objetivo é: " href="https://wa.me/558191319764"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.1.82.83-3-.2-.32A8.2 8.2 0 1 1 12 20.2Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.13-.17.24-.63.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5l.37-.43c.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.43.06-.66.31-.22.24-.86.84-.86 2.06 0 1.21.88 2.38 1 2.55.13.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg>Falar com o Sérgio</a></div><img class="homem2" src="../assets/img/sergio-braco.webp" width="491" height="984" loading="lazy" alt="Sérgio na academia, de regata preta"></div></section>
+<section class="fim"><div class="dentro"><div><h2>Me conta seu objetivo e sua rotina</h2><p>Assim consigo te explicar qual das opções faz mais sentido pra você.</p><a class="botao claro" data-msg="Oi, Sérgio! Vim pelo site e quero saber da consultoria online. Meu objetivo é: " href="https://wa.me/558191319764"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.1.82.83-3-.2-.32A8.2 8.2 0 1 1 12 20.2Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.13-.17.24-.63.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5l.37-.43c.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.43.06-.66.31-.22.24-.86.84-.86 2.06 0 1.21.88 2.38 1 2.55.13.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg>Falar com o Sérgio</a></div><img class="foto" src="../assets/img/foto-rosca.webp" width="880" height="1160" loading="lazy" alt="Sérgio na rosca unilateral no banco Scott"></div></section>
 </main>
 <footer class="rodape"><div class="dentro"><img src="../assets/logo.svg" width="910" height="585" alt="Trained by Sergio"><span>Sérgio R. Gonçalves, profissional de Educação Física</span><a href="https://www.instagram.com/trainedbysergio/">@trainedbysergio</a><a class="credito" href="https://www.instagram.com/winicius.dev/">Desenvolvido por <img src="../assets/winicius-dev.svg" width="44" height="44" alt=""><b>Winicius.dev</b></a></div></footer>
 <script src="../assets/site.js"></script>

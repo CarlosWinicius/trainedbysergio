@@ -12,15 +12,16 @@
 <meta property="og:image" content="https://www.wita.com.br/trainedbysergio/assets/img/compartilhar.jpg">
 <link rel="icon" href="../assets/favicon.svg">
 <link rel="preload" href="../assets/fontes/archivo-italico.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/img/sergio-braco.webp" as="image">
+<link rel="preload" href="../assets/img/sergio-desenvolvimento.webp" as="image">
 <link rel="stylesheet" href="../assets/base.css">
 <style>
 .abre{position:relative;isolation:isolate}
-.lado{position:relative;background:var(--roxo);overflow:hidden;height:min(60svh,520px);isolation:isolate;clip-path:polygon(0 0,100% 0,100% calc(100% - 56px),0 100%)}
-.lado .logo{position:absolute;left:0;top:0;width:186px;height:auto;padding:16px 56px 16px 20px;background:var(--preto);clip-path:polygon(0 0,100% 0,calc(100% - 46px) 100%,0 100%)}
-.lado .t{position:absolute;z-index:-2;width:128%;max-width:none;left:-6%;top:24%;height:auto}
-.lado .homem{position:absolute;z-index:-1;right:-14%;bottom:0;height:96%;width:auto}
-.lado h1{position:absolute;left:20px;bottom:74px;font-size:clamp(2.35rem,11vw,3.4rem);max-width:5.4em}
+.lado{position:relative;background:var(--roxo);overflow:hidden;height:min(66svh,570px);isolation:isolate;clip-path:polygon(0 0,100% 0,100% calc(100% - 56px),0 100%)}
+.lado .logo{position:absolute;left:0;top:0;width:150px;height:auto;padding:12px 44px 12px 16px;background:var(--preto);clip-path:polygon(0 0,100% 0,calc(100% - 36px) 100%,0 100%)}
+.lado .marca{position:absolute;z-index:-2;width:128%;left:-6%;top:24%;aspect-ratio:891/465}
+.lado .homem{position:absolute;z-index:-1;right:0;top:44px;width:100%;height:auto;animation:chega .8s .6s cubic-bezier(.16,.84,.24,1) both}
+@keyframes chega{from{transform:translateX(35%);opacity:0}}
+.lado h1{position:absolute;left:20px;bottom:74px;font-size:clamp(1.75rem,8.5vw,3.6rem);white-space:pre-line}
 .painel{padding:30px 20px 60px}
 .painel>p{margin-bottom:22px;color:var(--cinza);max-width:42ch}
 .compara{background:#fff;color:var(--preto);padding-block:72px}
@@ -39,14 +40,15 @@ td i{display:block;width:14px;height:3px;background:#9a92a8;margin:auto}
 .comeca li::before{content:counter(p);font:italic 900 2.6rem/1 Archivo,sans-serif;font-stretch:118%;color:var(--roxo-claro)}
 .comeca .botao{margin:26px 0 0;width:100%}
 .comeca img{width:112%;max-width:none;margin:30px 0 0 -6%;height:auto;filter:brightness(1.2)}
+@media(min-width:560px) and (max-width:959px){.lado{height:104vw}}
 @media(min-width:960px){
  .dentro{padding-inline:40px}
  .abre{display:grid;grid-template-columns:1.5fr 1fr;min-height:max(100vh,720px)}
  .lado{height:auto;clip-path:polygon(0 0,100% 0,calc(100% - min(46.6vh,16vw)) 100%,0 100%)}
  .lado .logo{width:270px;padding:24px 86px 24px 40px;clip-path:polygon(0 0,100% 0,calc(100% - 66px) 100%,0 100%)}
- .lado .t{width:96%;left:0;top:27%}
- .lado .homem{right:auto;left:28%;height:88%}
- .lado h1{left:40px;bottom:48px;font-size:clamp(3rem,5vw,5.2rem)}
+ .lado .marca{width:96%;left:0;top:27%}
+ .lado .homem{top:104px}
+ .lado h1{left:40px;bottom:44px;font-size:clamp(2.2rem,3.8vw,4.6rem)}
  .painel{padding:36px max(40px,calc((100vw - 1400px)/2)) 36px 0;align-self:center;position:relative;z-index:1}
  .compara{padding-block:110px}
  .compara .dentro{display:grid;grid-template-columns:1fr 1.35fr;gap:70px;align-items:start}
@@ -62,7 +64,8 @@ td i{display:block;width:14px;height:3px;background:#9a92a8;margin:auto}
 <body>
 <main>
 <section class="abre">
-<div class="lado"><img class="t" src="../assets/ts-tom.svg" width="891" height="465" alt=""><img class="homem" src="../assets/img/sergio-braco.webp" width="491" height="984" alt="Sérgio na academia, de regata preta" fetchpriority="high"><a href="https://www.instagram.com/trainedbysergio/" aria-label="Trained by Sergio no Instagram"><img class="logo" src="../assets/logo.svg" width="910" height="585" alt="Trained by Sergio"></a><h1>Monte seu treino comigo</h1></div>
+<div class="lado"><div class="marca"><img class="s" src="../assets/s-tom.svg" alt=""><img class="t" src="../assets/t-tom.svg" alt=""></div><img class="homem" src="../assets/img/sergio-desenvolvimento.webp" width="1022" height="1361" alt="Sérgio empurrando a carga no desenvolvimento inclinado" fetchpriority="high"><a href="https://www.instagram.com/trainedbysergio/" aria-label="Trained by Sergio no Instagram"><img class="logo" src="../assets/logo.svg" width="910" height="585" alt="Trained by Sergio"></a><h1>Monte seu
+treino comigo</h1></div>
 <div class="painel"><p>Consultoria online de musculação baseada em evidência. Escolha as opções, veja o valor e me mande pelo WhatsApp.</p><form class="monta"></form></div>
 </section>
 <section class="compara"><div class="dentro"><h2>O que muda pro Premium</h2><table><thead><tr><th><span class="oculto">Item</span></th><th scope="col">Essencial</th><th scope="col">Premium</th></tr></thead><tbody>

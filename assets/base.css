@@ -38,3 +38,10 @@ h1,h2,h3,.forte{font-family:Archivo,sans-serif;font-style:italic;font-weight:900
 .rodape .credito{gap:10px;text-decoration:none}.rodape .credito img{width:44px}.rodape .credito b{color:#fff;font-weight:600}
 .rodape a{display:inline-flex;align-items:center;min-height:44px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* logo: o T chega pela esquerda e o S pela direita, e se encaixam */
+.marca .t,.marca .s{position:absolute;inset:0;width:100%;height:100%}
+.marca .t{animation:da-esquerda 1.05s .15s cubic-bezier(.16,.84,.24,1) both}
+.marca .s{animation:da-direita 1.05s .15s cubic-bezier(.16,.84,.24,1) both}
+@keyframes da-esquerda{from{transform:translateX(-100vw)}}
+@keyframes da-direita{from{transform:translateX(100vw)}}
