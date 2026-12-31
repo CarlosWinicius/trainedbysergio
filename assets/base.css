@@ -28,8 +28,6 @@ h1,h2,h3,.forte{font-family:Archivo,sans-serif;font-style:italic;font-weight:900
 .monta input:checked+span{background:#fff;color:var(--preto)}
 .monta .tempo{grid-template-columns:repeat(4,1fr)}
 .monta .tempo label span{font-size:1rem;padding-inline:10px;white-space:nowrap}
-.monta input:disabled{cursor:not-allowed}
-.monta input:disabled+span{background:var(--grafite);color:#8f879e;text-decoration:line-through}
 @media(max-width:479px){.monta .tempo{grid-template-columns:1fr 1fr;row-gap:8px}.monta .tempo label:nth-of-type(3){margin-left:0}}
 .valor{font-size:clamp(3.9rem,17.5vw,6.6rem);line-height:.9;display:block;font-variant-numeric:tabular-nums}
 .valor small{font-size:.36em;vertical-align:1.05em;margin-right:.12em}
